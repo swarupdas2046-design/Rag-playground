@@ -1,5 +1,7 @@
 # RAG Project
 
+> **Status:** Under Development
+
 This project is a Node.js-based RAG (Retrieval-Augmented Generation) application using LangChain, Groq, and Pinecone.
 
 ## Features
