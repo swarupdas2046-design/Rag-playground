@@ -1,7 +1,7 @@
 import askAi from "./src/config/llm.js"
 
 
-const prompt = "What is Gen ai in 50 words"
+const prompt = "what is the definition of Real Friends"
 
 const response = await askAi(prompt)
 
