@@ -1,7 +1,8 @@
+import "dotenv/config"
 import askAi from "./src/config/llm.js"
 
 
-const prompt = "what is the definition of Real Friends"
+const prompt = "How many unused leaves NovaByte employees have in carry forward."
 
 const response = await askAi(prompt)
 
